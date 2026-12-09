@@ -1,4 +1,4 @@
-# Assignment 1: 
+# Stack on a Singly Linked List
 Implementing a Stack using a singly linked list of float elements.
 Using abstraction, constructors, copy constructors, operator overloading.
 Structuring code across multiple files: LinkedList.h, LinkedList.cpp, Stack.h, Stack.cpp, testStack.h, main.cpp.

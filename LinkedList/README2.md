@@ -1,6 +1,6 @@
 # Additional README
-# Assignment 4: Generic Queue using DoublyLinkedList (with Template Support)
-You will practice generic programming, constructor and destructor chaining, and object-oriented design across multiple files. Also, you will include a test suite and main.cpp with sample usage.
+# Generic Queue using DoublyLinkedList (with Template Support)
+Covers generic programming, constructor and destructor chaining, and object-oriented design across multiple files, with a test suite and main.cpp showing sample usage.
 
 # Objective
 Extend your DoublyLinkedList class to use C++ templates and implement a Queue data structure that works for any type — including built-in types (int, float, etc.) and custom user-defined types like Rational.

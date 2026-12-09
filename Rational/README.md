@@ -1,4 +1,4 @@
-# Assignment 2: Insertion Sort on a Templated Linked List of Rational Numbers in C++
+# Insertion Sort on a Templated Linked List of Rational Numbers in C++
 This project reinforces object-oriented programming, generic programming using templates, operator overloading, and basic sorting algorithms in C++.
 Structuring code across multiple files: Rational.h, Rational.cpp, testRational.h, testRational.cpp, main.cpp.
 Including test cases and expected outputs.

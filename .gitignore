@@ -10,10 +10,17 @@ a.out
 __MACOSX/
 
 DS 2023/
-backup_cs2233/
 
 # Local tool and editor state
 .claude/
 .graphify/
 graphify-out/
 .tools/
+
+# Problem statements, write-ups and submission archives stay local
+*.pdf
+*.zip
+copilot-instructions.md
+
+# Empty starter stubs stay local
+drafts/*_stub*
