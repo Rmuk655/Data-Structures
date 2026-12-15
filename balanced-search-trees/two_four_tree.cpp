@@ -556,6 +556,7 @@ void print_level_order(struct node *root)
 }
 
 // Main function used to run the given code for user inputs.
+#ifndef DS_NO_MAIN
 int main()
 {
     // Initialize the root of the (2-4)-Tree to nullptr.
@@ -660,3 +661,4 @@ int main()
         cin >> op;
     }
 }
+#endif

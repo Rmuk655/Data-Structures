@@ -21,7 +21,7 @@ BTreeNode *createNode(int key)
 {
     BTreeNode *root = new BTreeNode;
     root->key[0] = key;
-    for (int i = 1; i <= MAX; i++)
+    for (int i = 1; i < MAX; i++)
     {
         root->key[i] = INT_MAX;
     }
@@ -326,6 +326,7 @@ int del(struct BTreeNode *&root, int key)
                 root->key[j] = root->key[j + 1];
             for (int j = ind + 1; j < root->count; j++)
                 root->children[j] = root->children[j + 1];
+            root->children[root->count] = nullptr;
 
             root->count--;
             delete next_child;
@@ -370,6 +371,7 @@ int del(struct BTreeNode *&root, int key)
         if (no_of_children(sibling_1) > 0)
         {
             child_with_key->children[0] = sibling_1->children[sibling_1->count];
+            sibling_1->children[sibling_1->count] = nullptr;
         }
 
         root->key[ind - 1] = sibling_1->key[sibling_1->count - 1];
@@ -397,6 +399,7 @@ int del(struct BTreeNode *&root, int key)
         {
             for (int i = 1; i <= sibling_2->count; i++)
                 sibling_2->children[i - 1] = sibling_2->children[i];
+            sibling_2->children[sibling_2->count] = nullptr;
         }
 
         sibling_2->count--;
@@ -545,6 +548,7 @@ void print_level_order(struct BTreeNode *root)
 }
 
 // Main function used to run the given code for user inputs.
+#ifndef DS_NO_MAIN
 int main()
 {
     // Initialize the root of the B-Tree to nullptr.
@@ -646,3 +650,4 @@ int main()
         cin >> op;
     }
 }
+#endif

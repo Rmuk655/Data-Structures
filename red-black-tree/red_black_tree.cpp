@@ -631,6 +631,7 @@ void test()
 }
 
 // The main function runs the code with user input.
+#ifndef DS_NO_MAIN
 int main()
 {
     // We set the root of the tree to nullptr.
@@ -717,3 +718,4 @@ int main()
     // We release the tree before exiting.
     free_tree(root);
 }
+#endif

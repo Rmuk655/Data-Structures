@@ -1,6 +1,7 @@
 #include <iostream>
 #include <string>
 #include <vector>
+#include <climits>
 
 using namespace std;
 
@@ -330,6 +331,7 @@ void RB_ENUMERATE(struct Node *root, int a, int b)
 }
 
 // Main function used to run the given code for user inputs.
+#ifndef DS_NO_MAIN
 int main()
 {
     // Initialize the root of the RB-Tree to nullptr.
@@ -353,3 +355,4 @@ int main()
     // RB_ENUMERATE(root, a, b);
     // cout << endl;
 }
+#endif

@@ -3,6 +3,10 @@
 *.out
 *.o
 a.out
+tests/fuzz_avl
+tests/fuzz_rb
+tests/fuzz_two_four
+tests/fuzz_b_tree
 
 # editor / OS files
 .vscode/
