@@ -35,7 +35,6 @@ void dfs_1(struct node *&node, vector<int> &order)
 {
     node->color = GRAY;
     // node->distance = time;
-    // time++;
     for (int i = 0; i < node->adj_list.size(); i++)
     {
         if (node->adj_list[i]->color == WHITE)
@@ -46,14 +45,12 @@ void dfs_1(struct node *&node, vector<int> &order)
     order.push_back(node->data);
     node->color = BLACK;
     // node->finishing_time = time;
-    // time++;
 }
 
 void dfs_2(struct node *&node, int compID, vector<int> &component, int n)
 {
     node->color = GRAY;
     // node->distance = time;
-    // time++;
     int idx = node->data >= 0 ? n + node->data - 1 : n + node->data;
     component[idx] = compID;
     for (int i = 0; i < node->adj_list_rev.size(); i++)
@@ -65,25 +62,7 @@ void dfs_2(struct node *&node, int compID, vector<int> &component, int n)
     }
     node->color = BLACK;
     // node->finishing_time = time;
-    // time++;
 }
-
-// void print_dfs(vector<struct node *> &nodes_list)
-// {
-//     for (int i = 0; i < nodes_list.size(); i++)
-//     {
-//         nodes_list[i]->color = WHITE;
-//     }
-//     int time = 0;
-//     for (int i = 0; i < nodes_list.size(); i++)
-//     {
-//         if (nodes_list[i]->color == WHITE)
-//         {
-//             nodes_list[i]->path.push_back(nodes_list[i]->data);
-//             dfs_visit(nodes_list[i], time);
-//         }
-//     }
-// }
 
 bool satisfiable(int n, vector<struct node *> nodes_list, struct node *graph_start)
 {
@@ -105,7 +84,6 @@ bool satisfiable(int n, vector<struct node *> nodes_list, struct node *graph_sta
     int comp_id = 0;
 
     struct node *temp = graph_start;
-    // print_dfs(nodes_list);
     for (int i = (int)order.size() - 1; i >= 0; i--)
     {
         int index = order[i] > 0 ? n + order[i] - 1 : n + order[i];

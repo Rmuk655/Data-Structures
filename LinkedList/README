@@ -1,7 +1,7 @@
 # Stack on a Singly Linked List
 Implementing a Stack using a singly linked list of float elements.
 Using abstraction, constructors, copy constructors, operator overloading.
-Structuring code across multiple files: LinkedList.h, LinkedList.cpp, Stack.h, Stack.cpp, testStack.h, main.cpp.
+Structuring code across multiple files: LinkedList.h, Stack.h, testStack.h, Main.cpp.
 Writing a Makefile and testing using GCC.
 Including test cases and expected outputs.
 
